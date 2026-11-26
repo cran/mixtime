@@ -425,21 +425,21 @@ descriptive for developers.</p>
 <span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="fu">new_time_unit</span>(<span class="st">&quot;tu_symmetry454_year&quot;</span>,  <span class="at">parent =</span> mt_tz_unit)</span>
 <span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="co">#&gt; &lt;tu_symmetry454_year&gt; class</span></span>
 <span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a><span class="co">#&gt; @ parent     : &lt;mixtime::mt_tz_unit&gt;</span></span>
-<span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a><span class="co">#&gt; @ constructor: function(n, tz, calendar) {...}</span></span>
+<span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a><span class="co">#&gt; @ constructor: function(..., calendar) {...}</span></span>
 <span id="cb3-6"><a href="#cb3-6" tabindex="-1"></a><span class="co">#&gt; @ validator  : &lt;NULL&gt;</span></span>
 <span id="cb3-7"><a href="#cb3-7" tabindex="-1"></a><span class="co">#&gt; @ properties :</span></span>
-<span id="cb3-8"><a href="#cb3-8" tabindex="-1"></a><span class="co">#&gt;  $ n       : &lt;integer&gt; or &lt;double&gt;             </span></span>
-<span id="cb3-9"><a href="#cb3-9" tabindex="-1"></a><span class="co">#&gt;  $ calendar: &lt;NULL&gt; or S3&lt;mixtime::mt_calendar&gt;</span></span>
-<span id="cb3-10"><a href="#cb3-10" tabindex="-1"></a><span class="co">#&gt;  $ tz      : &lt;character&gt;</span></span>
+<span id="cb3-8"><a href="#cb3-8" tabindex="-1"></a><span class="co">#&gt;  $ n: &lt;integer&gt; or &lt;double&gt; = 1L</span></span>
+<span id="cb3-9"><a href="#cb3-9" tabindex="-1"></a><span class="co">#&gt;  $ calendar: &lt;NULL&gt; or S3&lt;mixtime::mt_calendar&gt; = attr(sys.function(), &quot;cal&quot;)</span></span>
+<span id="cb3-10"><a href="#cb3-10" tabindex="-1"></a><span class="co">#&gt;  $ tz: &lt;character&gt; = naive_tz</span></span>
 <span id="cb3-11"><a href="#cb3-11" tabindex="-1"></a><span class="fu">new_time_unit</span>(<span class="st">&quot;tu_symmetry454_month&quot;</span>, <span class="at">parent =</span> mt_tz_unit)</span>
 <span id="cb3-12"><a href="#cb3-12" tabindex="-1"></a><span class="co">#&gt; &lt;tu_symmetry454_month&gt; class</span></span>
 <span id="cb3-13"><a href="#cb3-13" tabindex="-1"></a><span class="co">#&gt; @ parent     : &lt;mixtime::mt_tz_unit&gt;</span></span>
-<span id="cb3-14"><a href="#cb3-14" tabindex="-1"></a><span class="co">#&gt; @ constructor: function(n, tz, calendar) {...}</span></span>
+<span id="cb3-14"><a href="#cb3-14" tabindex="-1"></a><span class="co">#&gt; @ constructor: function(..., calendar) {...}</span></span>
 <span id="cb3-15"><a href="#cb3-15" tabindex="-1"></a><span class="co">#&gt; @ validator  : &lt;NULL&gt;</span></span>
 <span id="cb3-16"><a href="#cb3-16" tabindex="-1"></a><span class="co">#&gt; @ properties :</span></span>
-<span id="cb3-17"><a href="#cb3-17" tabindex="-1"></a><span class="co">#&gt;  $ n       : &lt;integer&gt; or &lt;double&gt;             </span></span>
-<span id="cb3-18"><a href="#cb3-18" tabindex="-1"></a><span class="co">#&gt;  $ calendar: &lt;NULL&gt; or S3&lt;mixtime::mt_calendar&gt;</span></span>
-<span id="cb3-19"><a href="#cb3-19" tabindex="-1"></a><span class="co">#&gt;  $ tz      : &lt;character&gt;</span></span></code></pre></div>
+<span id="cb3-17"><a href="#cb3-17" tabindex="-1"></a><span class="co">#&gt;  $ n: &lt;integer&gt; or &lt;double&gt; = 1L</span></span>
+<span id="cb3-18"><a href="#cb3-18" tabindex="-1"></a><span class="co">#&gt;  $ calendar: &lt;NULL&gt; or S3&lt;mixtime::mt_calendar&gt; = attr(sys.function(), &quot;cal&quot;)</span></span>
+<span id="cb3-19"><a href="#cb3-19" tabindex="-1"></a><span class="co">#&gt;  $ tz: &lt;character&gt; = naive_tz</span></span></code></pre></div>
 <p>These time units are typically exported within a calendar object
 (shown below) and accessed via <code>$</code> notation.</p>
 </div>
